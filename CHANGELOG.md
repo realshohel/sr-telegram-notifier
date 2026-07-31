@@ -25,4 +25,4 @@ All notable changes to this project will be documented in this file.
 
 Shohel Rana
 
-🌐 https://shohelranaweb.com
+https://shohelranaweb.com
