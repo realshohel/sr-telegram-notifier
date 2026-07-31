@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Composer
+/vendor/
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Temporary
+*.tmp
+*.bak
